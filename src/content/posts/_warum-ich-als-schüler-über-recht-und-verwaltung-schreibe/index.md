@@ -33,7 +33,7 @@ Ich bin Maximilian, ich besuche ab September dieses Jahres die 13. Klasse des Gy
 
 Ich möchte versuchen so viele Bereiche wie möglich abzudecken und vielfältig über meine Lernerfolge und Etappen berichten. Sei es aus Ereignissen, die ich selbst miterlebt habe, oder aus Dingen, die mich beschäftigen – wie in folgenden Serien.
 
-- In **„Paragraph des Monats“** möchte ich einzelne Normen und Vorschriften vorstellen und versuchen, sie anhand einfacher Beispiele aus dem Alltag näherzubringen und verständlich zu machen.
+- In **„Paragraf des Monats“** möchte ich einzelne Normen und Vorschriften vorstellen und versuchen, sie anhand einfacher Beispiele aus dem Alltag näherzubringen und verständlich zu machen.
 - Bei **„Ein Fall, ein Schema“** soll es um konkrete Fälle aus dem Unterricht oder Alltag gehen, bei denen man selbst überlegen kann: *Wie würde ich diesen Fall rechtlich lösen?*
 
 Außerdem möchte ich über **Verwaltung und Kommunalpolitik** schreiben. Mich interessiert, wie Entscheidungen in einer Gemeinde entstehen, wie Verwaltungsverfahren ablaufen und wie Bürgerinnen und Bürger mit Behörden in Kontakt kommen. 
