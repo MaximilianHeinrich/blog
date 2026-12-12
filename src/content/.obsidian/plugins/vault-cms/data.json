@@ -338,7 +338,7 @@
     "autoConfigureObsidianGit": true,
     "repoName": "astro-narrow"
   },
-  "deploymentPlatform": "netlify",
+  "deploymentPlatform": "github-pages",
   "resolvePublicImages": false,
   "runWizardOnStartup": false,
   "wizardCompleted": true,
