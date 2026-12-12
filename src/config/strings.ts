@@ -60,6 +60,7 @@ export const ui = {
   'postNav.previous': 'Vorheriger',
   'post.readingTime': 'Min. Lesezeit',
   'post.readingTimeLabel': 'Geschätzte Lesezeit',
+  'post.updatedDate': 'Aktualisiert',
   'posts.description': 'Notizen, Essays und technische Beiträge.',
   'posts.title': 'Beiträge',
   'projects.description': 'Ausgewählte Projekte, Experimente und Notizen.',
