@@ -1,11 +1,11 @@
 export const siteConfig = {
   name: 'Blog | Maximilian Andreas Heinrich',
   shortName: 'Blog',
-  description: 'Ein Blog von einem Schüler, der sich für Recht und Verwaltung interessiert. Hier teile ich meine Gedanken zu diesen Themen und erzähle nebenbei, was im Schulalltag so passiert.',
+  description: 'Ein persönlicher Blog über Recht und Wirtschaft. Hier dokumentiere ich meine eigenständige Auseinandersetzung mit juristischen Fragestellungen, wirtschaftlichen Zusammenhängen und den Grundlagen des Rechnungswesens.',
   author: {
     name: 'Maximilian Andreas Heinrich',
     title: 'Schüler am Gymnasium Königsbrunn',
-    description: 'Ein Blog von einem Schüler, der sich für Recht und Verwaltung interessiert. Hier teile ich meine Gedanken zu diesen Themen und erzähle nebenbei, was im Schulalltag so passiert.',
+    description: 'Ein persönlicher Blog über Recht und Wirtschaft. Hier dokumentiere ich meine eigenständige Auseinandersetzung mit juristischen Fragestellungen, wirtschaftlichen Zusammenhängen und den Grundlagen des Rechnungswesens.',
     avatar: '/avatar.png',
     social: [
       { name: 'LinkedIn', url: 'https://www.linkedin.com/in/maxhei/', icon: 'simple-icons:linkedin' },
