@@ -70,7 +70,7 @@ const hasTaxonomy = taxonomyGroups.some((group) => group.terms.length > 0);
               class="h-4 w-4"
             />
             <span>
-              {t('post.updatedDate')}:
+              {t('post.updatedDate')}:{" "}
               <time datetime={updatedDate.toISOString()}>
                 {formatDate(updatedDate)}
               </time>
