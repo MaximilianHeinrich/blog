@@ -60,6 +60,10 @@ Lieber unregelmäßig und brauchbar als wöchentlich und dünn. Ich werde nichts
 
 Also bleibt dran, ich freue mich auf diesen aufregenden neuen Schritt.
 
+**Aktualisierung vom Dezember 2026**
+
+Seit der Veröffentlichung dieses Beitrags haben sich meine fachlichen Interessen weiterentwickelt. Neben juristischen Fragestellungen beschäftige ich mich zunehmend mit wirtschaftlichen Zusammenhängen sowie den Grundlagen des Steuerrechts und des Rechnungswesens. Diese Themen werden künftig ebenfalls Bestandteil dieses Blogs sein.
+
 ---
 
 *Bis zum nächsten Gedanken.*
