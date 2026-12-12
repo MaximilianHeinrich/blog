@@ -21,8 +21,11 @@ import { rehypeMermaid } from './src/lib/markdown/rehype-mermaid.mjs';
 // configured, otherwise the netlify.app subdomain), so production builds get
 // absolute RSS and sitemap URLs without any extra configuration. ASTRO_SITE
 // still wins when set explicitly, which is what the GitHub Pages workflow does.
-const site = process.env.ASTRO_SITE || process.env.URL;
-const base = process.env.ASTRO_BASE;
+const site =
+    process.env.ASTRO_SITE ||
+    'https://blog.maximilianheinrich.com';
+
+const base = process.env.ASTRO_BASE || '/';
 
 // Without an origin, RSS and sitemap fall back to the build-time request origin
 // and bake in `http://localhost:4321`. That is harmless locally but would send
