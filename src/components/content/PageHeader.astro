@@ -1,0 +1,17 @@
+---
+import { formatDate } from '../../lib/content/entries';
+
+interface Props {
+  title: string;
+  description?: string;
+  date?: Date;
+}
+
+const { title, description, date } = Astro.props;
+---
+
+<header class="mb-10">
+  {date && <time class="text-sm text-muted-foreground" datetime={date.toISOString()}>{formatDate(date)}</time>}
+  <h1 class="mt-2 text-3xl font-bold tracking-normal sm:text-4xl">{title}</h1>
+  {description && <p class="mt-4 max-w-2xl text-muted-foreground">{description}</p>}
+</header>

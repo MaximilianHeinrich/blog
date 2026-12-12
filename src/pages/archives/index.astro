@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import PageHeader from '../../components/content/PageHeader.astro';
+import ArchiveTimeline from '../../components/content/ArchiveTimeline.astro';
+import ArchiveFilters from '../../components/content/ArchiveFilters.astro';
+import { collectArchiveTerms, getPublishedEntries } from '../../lib/content/entries';
+import { t } from '../../config/strings';
+
+const posts = await getPublishedEntries('posts');
+const categories = collectArchiveTerms(posts, 'categories');
+const tags = collectArchiveTerms(posts, 'tags');
+---
+
+<BaseLayout title={t('archive.title')} description={t('archive.description')}>
+  <PageHeader title={t('archive.title')} description={t('archive.description')} />
+  <ArchiveFilters categories={categories} tags={tags} total={posts.length} />
+  <ArchiveTimeline posts={posts} />
+</BaseLayout>

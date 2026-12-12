@@ -1,0 +1,32 @@
+---
+import { Image } from 'astro:assets';
+
+/**
+ * Renders an entry's cover, which the schema allows to be either shape:
+ * a co-located file that Astro has imported and can optimize, or a plain
+ * remote URL that has to be passed through untouched.
+ */
+interface Props {
+  cover: ImageMetadata | string;
+  alt?: string;
+  class?: string;
+  loading?: 'eager' | 'lazy';
+  widths?: number[];
+  sizes?: string;
+}
+
+const { cover, alt = '', class: className, loading = 'lazy', widths, sizes } = Astro.props;
+const isRemote = typeof cover === 'string';
+---
+
+{isRemote ? (
+  <img src={cover as string} alt={alt} class={className} loading={loading} />
+) : (
+  <Image
+    src={cover as ImageMetadata}
+    alt={alt}
+    class={className}
+    loading={loading}
+    {...widths ? { widths, sizes: sizes ?? '100vw' } : {}}
+  />
+)}

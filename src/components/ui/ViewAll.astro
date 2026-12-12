@@ -1,0 +1,19 @@
+---
+import { Icon } from 'astro-icon/components';
+import { t } from '../../config/strings';
+
+interface Props {
+  href: string;
+  label?: string;
+}
+
+const { href, label } = Astro.props;
+---
+
+<a
+  href={href}
+  class="group inline-flex min-h-9 items-center gap-1.5 rounded-[var(--radius-control)] px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors duration-200 hover:bg-accent hover:text-accent-foreground"
+>
+  <span>{label ?? t('home.viewAll')}</span>
+  <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
+</a>

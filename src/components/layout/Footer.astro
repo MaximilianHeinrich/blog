@@ -1,0 +1,124 @@
+
+---
+import { Icon } from 'astro-icon/components';
+import { getFooterNavigation } from '../../config/navigation';
+import { siteConfig } from '../../config/site';
+import { withBase } from '../../config/paths';
+
+const year = new Date().getFullYear();
+const navigation = getFooterNavigation();
+
+const legalLinks = [
+  {
+    label: 'Impressum',
+    href: 'https://maximilianheinrich.com/imprint'
+  },
+  {
+    label: 'Datenschutz',
+    href: 'https://maximilianheinrich.com/privacy'
+  }
+];
+---
+
+<footer class="mt-16 py-8 text-sm text-muted-foreground">
+
+  <!-- Footer navigation -->
+  {navigation.length > 0 && (
+    <nav class="mb-6" aria-label="Footer-Navigation">
+      <div class="flex flex-wrap items-center justify-center gap-1">
+        {navigation.map((item) => (
+          <a href={item.href} class="footer-nav-link">
+            <Icon name={item.icon} class="h-4 w-4" />
+            <span>{item.label}</span>
+          </a>
+        ))}
+      </div>
+    </nav>
+  )}
+
+  <div class="mb-6 border-t border-border"></div>
+
+  <!-- Copyright and social links -->
+  <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+    <p>© {year} {siteConfig.author.name}</p>
+
+    <div class="flex items-center gap-2">
+      {siteConfig.author.social.map((item) => (
+        <a
+          class="grid h-9 w-9 place-items-center rounded-[var(--radius-control)] transition-colors duration-200 hover:bg-accent hover:text-accent-foreground"
+          href={item.url}
+          aria-label={item.name}
+        >
+          <Icon name={item.icon} class="h-4 w-4" />
+        </a>
+      ))}
+    </div>
+  </div>
+
+  <!-- Legal footer -->
+  <nav class="legal-footer" aria-label="Rechtliche Informationen und RSS">
+    {legalLinks.map((item) => (
+      <>
+        <a href={item.href} class="legal-link">
+          {item.label}
+        </a>
+        <span class="separator" aria-hidden="true">·</span>
+      </>
+    ))}
+
+    <a href={withBase('/rss.xml')} class="legal-link rss-link">
+      <Icon name="lucide:rss" class="h-3.5 w-3.5" />
+      <span>RSS</span>
+    </a>
+  </nav>
+
+</footer>
+
+<style>
+  .legal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 16px;
+
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: var(--color-muted-foreground);
+  }
+
+  .legal-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: 4px;
+
+    transition: color 200ms ease;
+  }
+
+  .legal-link:hover {
+    color: var(--color-foreground);
+    text-decoration: underline;
+  }
+
+  .legal-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  .separator {
+    opacity: 0.5;
+    user-select: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .legal-link {
+      transition: none;
+    }
+  }
+</style>

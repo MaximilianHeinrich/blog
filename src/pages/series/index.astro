@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import PageHeader from '../../components/content/PageHeader.astro';
+import SeriesList from '../../components/content/SeriesList.astro';
+import { getAllSeries } from '../../lib/content/series';
+import { t } from '../../config/strings';
+
+const series = await getAllSeries();
+---
+
+<BaseLayout title={t('series.title')} description={t('series.description')}>
+  <PageHeader title={t('series.title')} description={t('series.description')} />
+  <SeriesList series={series} />
+</BaseLayout>

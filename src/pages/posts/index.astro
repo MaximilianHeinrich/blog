@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import EntryList from '../../components/content/EntryList.astro';
+import PageHeader from '../../components/content/PageHeader.astro';
+import { getPublishedEntries } from '../../lib/content/entries';
+import { t } from '../../config/strings';
+
+const posts = await getPublishedEntries('posts');
+---
+
+<BaseLayout title={t('posts.title')} description={t('posts.description')}>
+  <PageHeader title={t('posts.title')} description={t('posts.description')} />
+  <EntryList entries={posts} collection="posts" />
+</BaseLayout>

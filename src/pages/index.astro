@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import HomePage from '../components/home/HomePage.astro';
+import { contentTypes } from '../config/content';
+import { withBase } from '../config/paths';
+import { siteConfig } from '../config/site';
+import { getPublishedEntries } from '../lib/content/entries';
+
+const sections = await Promise.all(Object.entries(contentTypes)
+  .filter(([, config]) => config.home?.enabled)
+  .map(async ([id, config]) => {
+    const home = config.home!;
+    const entries = await getPublishedEntries(config.collection);
+    const visibleEntries = home.featuredOnly ? entries.filter((entry) => 'featured' in entry.data && entry.data.featured) : entries;
+
+    return {
+      id: id as keyof typeof contentTypes,
+      title: home.title,
+      href: withBase(config.path),
+      entries: visibleEntries.slice(0, home.limit)
+    };
+  }));
+---
+
+<BaseLayout title={siteConfig.name} description={siteConfig.description}>
+  <HomePage sections={sections} />
+</BaseLayout>

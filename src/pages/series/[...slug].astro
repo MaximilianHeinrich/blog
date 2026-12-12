@@ -1,0 +1,34 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../components/content/Breadcrumbs.astro';
+import PageHeader from '../../components/content/PageHeader.astro';
+import SeriesChapterList from '../../components/content/SeriesChapterList.astro';
+import { withBase } from '../../config/paths';
+import { siteConfig } from '../../config/site';
+import { getAllSeries, type ResolvedSeries } from '../../lib/content/series';
+import { t } from '../../config/strings';
+
+export async function getStaticPaths() {
+  const series = await getAllSeries();
+  return series.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+const { item } = Astro.props as { item: ResolvedSeries };
+const { Content } = await render(item.entry);
+---
+
+<BaseLayout title={item.entry.data.title} description={item.entry.data.description}>
+  <Breadcrumbs
+    items={[
+      { label: siteConfig.shortName, href: withBase('/'), icon: 'lucide:home' },
+      { label: t('series.title'), href: withBase('/series/'), icon: 'lucide:list-ordered' },
+      { label: item.entry.data.title, icon: 'lucide:book-open' }
+    ]}
+  />
+  <PageHeader title={item.entry.data.title} description={item.entry.data.description} />
+  <article class="prose max-w-none">
+    <Content />
+  </article>
+  <SeriesChapterList chapters={item.chapters} />
+</BaseLayout>

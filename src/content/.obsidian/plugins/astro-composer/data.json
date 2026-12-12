@@ -1,0 +1,82 @@
+{
+  "defaultTemplate": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ncover: \"\"\ntags: []\ncategories: []\ntoc: \"\"\nmath: true\nmermaid: true\ngallery: true\nlightbox: true\n---\n",
+  "autoInsertProperties": true,
+  "dateFormat": "YYYY-MM-DD",
+  "enableCopyHeadingLink": true,
+  "copyHeadingLinkFormat": "astro",
+  "addTrailingSlashToLinks": true,
+  "enableOpenTerminalCommand": true,
+  "terminalProjectRootPath": "../..",
+  "terminalApplicationName": "",
+  "enableTerminalDebugLogging": false,
+  "enableTerminalRibbonIcon": true,
+  "enableOpenConfigFileCommand": true,
+  "configFilePath": "../../astro.config.mjs",
+  "enableConfigRibbonIcon": true,
+  "contentTypes": [
+    {
+      "id": "content-type-1785875914100-pp8u3xj43",
+      "name": "Posts",
+      "folder": "posts",
+      "linkBasePath": "/posts/",
+      "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ncover: \"\"\ntags: []\ncategories: []\ntoc: \"\"\nmath: true\nmermaid: true\ngallery: true\nlightbox: true\n---\n",
+      "enabled": true,
+      "creationMode": "folder",
+      "indexFileName": "index",
+      "ignoreSubfolders": false,
+      "enableUnderscorePrefix": true
+    },
+    {
+      "id": "content-type-1785875914100-d20j85qdq",
+      "name": "Pages",
+      "folder": "pages",
+      "linkBasePath": "/",
+      "template": "---\ntitle: \"{{title}}\"\ndescription: \"\"\nlayout: \"\"\ntoc: false\n---\n",
+      "enabled": true,
+      "creationMode": "file",
+      "indexFileName": "index",
+      "ignoreSubfolders": false,
+      "enableUnderscorePrefix": false
+    },
+    {
+      "id": "content-type-1785875914100-43k4on6bw",
+      "name": "Projects",
+      "folder": "projects",
+      "linkBasePath": "/projects/",
+      "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ncover: \"\"\ntags: []\nfeatured: true\nlinks: []\ntoc: \"\"\n---\n",
+      "enabled": true,
+      "creationMode": "file",
+      "indexFileName": "index",
+      "ignoreSubfolders": false,
+      "enableUnderscorePrefix": false
+    },
+    {
+      "id": "content-type-1785875914100-4cqe1j8s8",
+      "name": "Series",
+      "folder": "series",
+      "linkBasePath": "/series/",
+      "template": "---\ntitle: \"{{title}}\"\ndescription: \"\"\nchapters: []\n---\n",
+      "enabled": true,
+      "creationMode": "file",
+      "indexFileName": "index",
+      "ignoreSubfolders": false,
+      "enableUnderscorePrefix": false
+    }
+  ],
+  "migrationCompleted": true,
+  "helpButtonReplacement": {
+    "enabled": true,
+    "commandId": "astro-composer:edit-astro-config",
+    "iconId": "rocket"
+  },
+  "showMdxFilesInExplorer": false,
+  "processBackgroundFileChanges": true,
+  "syncDraftDate": true,
+  "draftDetectionMode": "underscore-prefix",
+  "draftProperty": "",
+  "draftLogic": "true-is-draft",
+  "publishDateField": "pubDate",
+  "renameOnTitleClick": false,
+  "updateModifiedDate": false,
+  "modifiedDateField": ""
+}
