@@ -4,6 +4,7 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "date": "date",
-    "chapters": "multitext"
+    "chapters": "multitext",
+    "updatedDate": "date"
   }
 }

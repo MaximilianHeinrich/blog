@@ -17,6 +17,7 @@ gallery: true
 lightbox: true
 draft: false
 featured: true
+updatedDate: 2026-12-12
 ---
 > [!quote] Ein Grundsatz des Rechts
 > „Ignorantia juris non excusat“
